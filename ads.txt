@@ -1,0 +1,4 @@
+# Arquivo reservado para o Google AdSense.
+# Substitua todo este conteúdo pela linha fornecida na sua conta, no formato:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Não publique um ID de exemplo.

@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Senhas e verificação em duas etapas: um guia simples para proteger suas contas",
+    "description": "Guia prático para criar senhas longas e únicas, usar gerenciador, ativar a verificação em duas etapas e preparar a recuperação das contas com segurança.",
+    "category": "Segurança Digital",
+    "tags": "senhas, verificação em duas etapas, contas online",
+    "url": "/artigos/senhas-e-verificacao-em-duas-etapas/"
+  },
+  {
+    "title": "Score de crédito: mitos, o que influencia e como melhorar com hábitos reais",
+    "description": "Entenda o score de crédito, os fatores que influenciam a pontuação, os mitos mais comuns e os cuidados com promessas de limpar o nome sem cair em golpe.",
+    "category": "Finanças",
+    "tags": "score de crédito, nome limpo, educação financeira",
+    "url": "/artigos/score-de-credito-mitos/"
+  },
+  {
+    "title": "Reserva de emergência: como montar a sua, mesmo começando com pouco",
+    "description": "Aprenda a calcular, montar e usar sua reserva de emergência sem complicação, com exemplos práticos para rendas fixas e variáveis no Brasil de hoje.",
+    "category": "Finanças",
+    "tags": "reserva de emergencia, planejamento financeiro, orcamento familiar",
+    "url": "/artigos/reserva-de-emergencia/"
+  },
+  {
+    "title": "Regra 50-30-20: como adaptar o orçamento à realidade brasileira",
+    "description": "Entenda a regra 50-30-20, veja exemplos com rendas diferentes e aprenda a adaptar os percentuais ao custo de vida da sua família no Brasil de hoje.",
+    "category": "Finanças",
+    "tags": "orcamento, regra 50 30 20, financas pessoais",
+    "url": "/artigos/regra-50-30-20/"
+  },
+  {
+    "title": "Precificação para pequeno negócio: margem, markup e o preço que sustenta a empresa",
+    "description": "Aprenda a calcular o preço de venda com custos, despesas, margem e markup, veja um exemplo completo e saiba quando revisar seus preços com segurança.",
+    "category": "Negócios",
+    "tags": "precificacao, markup, margem de lucro",
+    "url": "/artigos/precificacao-pequeno-negocio/"
+  },
+  {
+    "title": "MEI em 2027: limite de R$ 110 mil, 2 funcionários e o que preparar desde já",
+    "description": "A Lei Complementar 238/2026 muda o MEI em 2027: teto de R$ 110 mil, até 2 empregados e remissão de dívida do INSS. Veja prazos e como se preparar.",
+    "category": "Negócios",
+    "tags": "MEI 2027, limite do MEI, DAS, Simples Nacional, pequenos negócios",
+    "url": "/artigos/mei-2027/"
+  },
+  {
+    "title": "IA no atendimento de pequeno negócio: usos úteis, limites e cuidados",
+    "description": "Veja onde a IA ajuda no atendimento de um pequeno negócio, onde pode errar e como implantar com revisão humana, privacidade e respeito ao cliente.",
+    "category": "Inteligência Artificial",
+    "tags": "IA, atendimento, pequeno negócio",
+    "url": "/artigos/ia-no-atendimento-pequeno-negocio/"
+  },
+  {
+    "title": "Golpes com Pix: como se proteger antes, durante e depois do pagamento",
+    "description": "Guia prático para reconhecer golpes com Pix, conferir nome e documento do destinatário, ajustar limites e agir rápido se cair em fraude passo a passo.",
+    "category": "Segurança Digital",
+    "tags": "Pix, golpes, segurança bancária",
+    "url": "/artigos/golpes-pix-como-se-proteger/"
+  },
+  {
+    "title": "Fluxo de caixa para pequeno negócio: como prever o saldo e evitar sustos",
+    "description": "Aprenda a montar um fluxo de caixa simples, lidar com prazos de recebimento e pagamento e cuidar do capital de giro do seu pequeno negócio hoje.",
+    "category": "Negócios",
+    "tags": "fluxo de caixa, capital de giro, pequeno negocio",
+    "url": "/artigos/fluxo-de-caixa-pequeno-negocio/"
+  },
+  {
+    "title": "DAS do MEI: guia prático para pagar, regularizar atraso e declarar",
+    "description": "Entenda o DAS do MEI, o vencimento mensal, como gerar a guia oficial, o que fazer em atraso, o parcelamento e a declaração DASN-SIMEI sem cair em site falso.",
+    "category": "Negócios",
+    "tags": "MEI, DAS, DASN-SIMEI",
+    "url": "/artigos/das-mei-guia-pratico/"
+  },
+  {
+    "title": "Como separar as contas da pessoa física e da empresa no MEI e no pequeno negócio",
+    "description": "Veja como separar o dinheiro pessoal do dinheiro da empresa, definir pró-labore e organizar o fluxo do MEI e do pequeno negócio sem complicação.",
+    "category": "Negócios",
+    "tags": "MEI, pequeno negocio, gestao financeira",
+    "url": "/artigos/separar-contas-pf-pj/"
+  },
+  {
+    "title": "Como avaliar ferramentas de IA sem cair em promessa bonita",
+    "description": "Compare ferramentas de IA antes de assinar usando critérios práticos de tarefa, custo total, dados, testes, erros, suporte e saída sem cair em promessa.",
+    "category": "Inteligência Artificial",
+    "tags": "ferramentas de IA, avaliação, produtividade",
+    "url": "/artigos/como-avaliar-ferramentas-de-ia/"
+  },
+  {
+    "title": "Cartão de crédito e rotativo: como a fatura vira dívida e como sair dela",
+    "description": "Entenda fatura, pagamento mínimo, crédito rotativo e parcelamento da fatura, com as regras do Banco Central e um plano prático para sair da dívida.",
+    "category": "Finanças",
+    "tags": "cartao de credito, rotativo, dividas",
+    "url": "/artigos/cartao-de-credito-rotativo/"
+  },
+  {
+    "title": "Golpe da voz clonada com IA: como funciona e a palavra que protege sua família",
+    "description": "Poucos segundos de áudio bastam para clonar a voz de um parente e pedir Pix. Veja como o golpe funciona, a defesa em 3 regras e o que fazer se já caiu.",
+    "category": "Segurança Digital",
+    "tags": "voz clonada, golpe do Pix, inteligência artificial, segurança digital",
+    "url": "/artigos/golpe-voz-clonada-ia/"
+  },
+  {
+    "title": "Seu 13º já tem dono: como se preparar para as contas de janeiro",
+    "description": "IPVA, IPTU, material escolar e fatura do Natal chegam juntos em janeiro. Veja um exemplo com números e a ordem certa de usar o décimo terceiro.",
+    "category": "Finanças",
+    "tags": "décimo terceiro, contas de janeiro, IPVA, IPTU, orçamento",
+    "url": "/artigos/contas-de-janeiro-13o/"
+  },
+  {
+    "title": "Pix parcelado é empréstimo: a conta que você precisa fazer antes de confirmar",
+    "description": "Pix parcelado não é Pix comum: é crédito com juros e IOF. Veja a comparação com cartão sem juros e Pix à vista num exemplo calculado de R$ 1.200.",
+    "category": "Finanças",
+    "tags": "pix parcelado, cartão de crédito, juros, educação financeira",
+    "url": "/artigos/pix-parcelado/"
+  },
+  {
+    "title": "Dívida externa do Brasil: o que o recorde significa e o que é exagero",
+    "description": "A dívida externa bruta bateu recorde e voltou a superar as reservas. Entenda quem deve esse dinheiro, o que preocupa de verdade e o efeito no seu bolso.",
+    "category": "Finanças",
+    "tags": "dívida externa, reservas internacionais, dólar, Banco Central, economia",
+    "url": "/artigos/divida-externa-brasil/"
+  },
+  {
+    "title": "Bets e o orçamento das famílias: os números, a matemática da casa e o teste das 3 perguntas",
+    "description": "Pesquisas de 2026 apontam milhões de apostadores e contas atrasadas por causa de bets. Entenda os números, a matemática da casa e quando vira dívida.",
+    "category": "Finanças",
+    "tags": "bets, apostas online, endividamento, finanças pessoais",
+    "url": "/artigos/bets-apostas-contas/"
+  }
+]
