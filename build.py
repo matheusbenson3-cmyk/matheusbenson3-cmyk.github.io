@@ -133,7 +133,8 @@ def header(title,description,path,schema=None,og_type="website"):
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="{SITE}" href="/feed.xml">
 <link rel="stylesheet" href="/assets/style.css">
-<!-- AdSense: inserir aqui, somente após criar a conta, a meta google-adsense-account e/ou o script fornecido pelo Google. Não usar ID de exemplo. -->
+<meta name="google-adsense-account" content="ca-pub-3387933603970338">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3387933603970338" crossorigin="anonymous"></script>
 {schema_html}
 </head>
 <body>
@@ -452,7 +453,7 @@ def main():
     write("assets/search-index.json",json.dumps([{"title":a['title'],"description":a['description'],"category":a['cat_label'],"tags":a.get('tags',''),"url":a['url']} for a in ARTICLES],ensure_ascii=False,indent=2))
     write("manifest.webmanifest",json.dumps({"name":SITE,"short_name":"Benson IA","lang":"pt-BR","start_url":"/","display":"standalone","background_color":"#07182b","theme_color":"#07182b","icons":[{"src":"/assets/favicon.svg","sizes":"any","type":"image/svg+xml"}]},ensure_ascii=False,indent=2))
     write("robots.txt",f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
-    write("ads.txt","# Arquivo reservado para o Google AdSense.\n# Substitua todo este conteúdo pela linha fornecida na sua conta, no formato:\n# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0\n# Não publique um ID de exemplo.\n")
+    write("ads.txt","google.com, pub-3387933603970338, DIRECT, f08c47fec0942fa0\n")
     urls=["/","/artigos/","/ferramentas/","/busca/"]+[f"/categorias/{s}/" for s,_,_ in CATS.values()]+[a['url'] for a in ARTICLES]+[f"/{s}/" for s in PAGES]
     sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u in urls: sitemap+=f"  <url><loc>{BASE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n"
