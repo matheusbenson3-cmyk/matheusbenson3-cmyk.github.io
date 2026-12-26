@@ -133,6 +133,7 @@ def header(title,description,path,schema=None,og_type="website"):
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="{SITE}" href="/feed.xml">
 <link rel="stylesheet" href="/assets/style.css">
+<meta name="google-site-verification" content="8RJcnlBGUveygVwThUkRKqtcKP9PgGwyFahdY1LB8bw">
 <meta name="google-adsense-account" content="ca-pub-3387933603970338">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3387933603970338" crossorigin="anonymous"></script>
 {schema_html}
