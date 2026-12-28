@@ -134,6 +134,8 @@ def header(title,description,path,schema=None,og_type="website"):
 <link rel="alternate" type="application/rss+xml" title="{SITE}" href="/feed.xml">
 <link rel="stylesheet" href="/assets/style.css">
 <meta name="google-site-verification" content="8RJcnlBGUveygVwThUkRKqtcKP9PgGwyFahdY1LB8bw">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S63VS7ZDEJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-S63VS7ZDEJ');</script>
 <meta name="google-adsense-account" content="ca-pub-3387933603970338">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3387933603970338" crossorigin="anonymous"></script>
 {schema_html}
@@ -278,8 +280,10 @@ PAGES = {
 <h2>Quem é responsável por este site</h2>
 <p>O Benson Negócios &amp; IA é mantido por Matheus Benson. Dúvidas sobre privacidade podem ser enviadas pelos canais listados na página de <a href="/contato/">contato</a>.</p>
 <h2>Dados que este site coleta diretamente</h2>
-<p>Este é um site estático hospedado no GitHub Pages. Ele não possui cadastro de usuários, formulário próprio, comentários próprios nem ferramenta de análise instalada pelo mantenedor nesta versão. As calculadoras da página de ferramentas funcionam no seu navegador e os valores digitados não são enviados para este site.</p>
+<p>Este é um site estático hospedado no GitHub Pages. Ele não possui cadastro de usuários, formulário próprio nem comentários próprios. As calculadoras da página de ferramentas funcionam no seu navegador e os valores digitados não são enviados para este site.</p>
 <p>Como qualquer hospedagem, o GitHub pode registrar dados técnicos de acesso, como endereço IP, data, hora, página solicitada e informações do navegador, para segurança e funcionamento do serviço, conforme as políticas do GitHub.</p>
+<h2>Métricas de audiência</h2>
+<p>Este site usa o Google Analytics 4 para medir visitas de forma agregada: páginas acessadas, origem do acesso (busca, redes sociais, links), tipo de dispositivo e tempo de leitura. O Google pode usar cookies e identificadores para essa medição, conforme as políticas do Google. Você pode bloquear cookies no navegador ou usar a extensão oficial de desativação do Google Analytics.</p>
 <h2>Cookies e publicidade</h2>
 <p>Este site pode exibir anúncios do Google AdSense. Quando a publicidade estiver ativa, o Google e seus parceiros poderão usar cookies e tecnologias semelhantes para exibir, limitar, medir e, conforme suas escolhas e a legislação aplicável, personalizar anúncios com base em visitas a este e a outros sites.</p>
 <ul><li>Você pode gerenciar a personalização de anúncios do Google em <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Configurações de anúncios do Google</a>.</li>
